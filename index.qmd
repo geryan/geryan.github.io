@@ -43,7 +43,7 @@ Adjunct Research Fellow
 ## My work {.home-h2}
 
 ::: profile-links
-[Publications](publications.qmd) [R Packages](software.qmd)
+[Publications](publications.qmd) [Software](software.qmd)
 :::
 
 ## Elsewhere {.home-h2}

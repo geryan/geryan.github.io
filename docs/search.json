@@ -2,30 +2,37 @@
   {
     "objectID": "software.html#traveltime",
     "href": "software.html#traveltime",
-    "title": "R Packages",
+    "title": "Software",
     "section": "traveltime",
     "text": "traveltime\nhttps://idem-lab.github.io/traveltime\ntraveltime includes functions to calculate and create a raster of the travel time over space from a user-supplied collection of points."
   },
   {
     "objectID": "software.html#sdmtools",
     "href": "software.html#sdmtools",
-    "title": "R Packages",
+    "title": "Software",
     "section": "sdmtools",
     "text": "sdmtools\nhttps://idem-lab.github.io/sdmtools\nsdmtools is a set of utilities to support species distribution modelling workflows, primarily via manipulation of spatial data in terra."
   },
   {
     "objectID": "software.html#idpalette",
     "href": "software.html#idpalette",
-    "title": "R Packages",
+    "title": "Software",
     "section": "idpalette",
     "text": "idpalette\nhttps://idem-lab.github.io/idpalette/\nidpalette provides a set of colour ramps and utility functions in IDEM, IDDU, and ACEFA palettes."
   },
   {
     "objectID": "software.html#targets.utils",
     "href": "software.html#targets.utils",
-    "title": "R Packages",
+    "title": "Software",
     "section": "targets.utils",
     "text": "targets.utils\nhttps://geryan.github.io/targets.utils/\ntargets.utils provides utility functions for working with targets pipelines."
+  },
+  {
+    "objectID": "software.html#vector-atlas-training-resources-hub",
+    "href": "software.html#vector-atlas-training-resources-hub",
+    "title": "Software",
+    "section": "Vector Atlas Training Resources Hub",
+    "text": "Vector Atlas Training Resources Hub\nhttps://vector-atlas.github.io/vector_atlas_training_hub/\nHub of training resources for Vector Atlas students, interns, and partners."
   },
   {
     "objectID": "index.html#current-work",
@@ -53,7 +60,7 @@
     "href": "index.html#my-work",
     "title": "Gerry Ryan",
     "section": "My work",
-    "text": "My work\n\nPublications R Packages"
+    "text": "My work\n\nPublications Software"
   },
   {
     "objectID": "index.html#elsewhere",

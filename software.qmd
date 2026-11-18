@@ -1,6 +1,8 @@
 ---
-title: "R Packages"
+title: "Software"
 ---
+
+# R Packages 
 
 ## `traveltime`
 
@@ -25,3 +27,11 @@ title: "R Packages"
 <https://geryan.github.io/targets.utils/>
 
 `targets.utils` provides utility functions for working with `targets` pipelines.
+
+# Websites
+
+## Vector Atlas Training Resources Hub
+
+<https://vector-atlas.github.io/vector_atlas_training_hub/>
+
+Hub of training resources for Vector Atlas students, interns, and partners.
